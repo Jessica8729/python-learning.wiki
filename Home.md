@@ -1,5 +1,5 @@
 Welcome to the python-learning wiki!
-#学习Python体会
+# 学习Python体会
 
 ## 关于“电脑”与“计算机”的本质
   1. 计算机的本质是计算；
