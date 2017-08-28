@@ -3,13 +3,13 @@
 ## 1. VPN和OpenVPN是什么？
 VPN：Virtual Private Network，即在公用网络上建立专用网络，进行加密通讯，适合企业之间或个人与公司之间的安全数据传输。
 
-VPN网关通过对数据包的加密和数据包目标地址的转换实现远程访问。
+VPN网关通过对数据包的加密和数据包目标地址的转换实现远程访问。见[百度百科：VPN虚拟专用网络](https://baike.baidu.com/item/虚拟专用网络/8747869?fr=aladdin&fromid=382304&fromtitle=VPN)
 
-OpenVPN 是一个基于 OpenSSL 库的应用层 VPN 实现。OpenVPN允许参与建立VPN的单点使用共享金钥，电子证书，或者用户名/密码来进行身份验证。它大量使用了OpenSSL加密库中的SSLv3/TLSv1 协议函式库。
+OpenVPN 是一个基于 OpenSSL 库的应用层 VPN 实现。OpenVPN允许参与建立VPN的单点使用共享金钥，电子证书，或者用户名/密码来进行身份验证。它大量使用了OpenSSL加密库中的SSLv3/TLSv1 协议函式库。见[百度百科：OpenVPN](https://baike.baidu.com/item/OpenVPN/10718662?fr=aladdin)
 
-SSL是Secure Sockets Layer（安全套接层协议）的缩写，可以在Internet上提供秘密性传输。
+SSL是Secure Sockets Layer（安全套接层协议）的缩写，可以在Internet上提供秘密性传输。见[百度百科:SSL](https://baike.baidu.com/item/SSL/320778?fromtitle=SSL协议&fromid=4602579)
 
-OpenSSL 是一个安全套接字层密码库，囊括主要的密码算法、常用的密钥和证书封装管理功能及SSL协议。
+OpenSSL 是一个安全套接字层密码库，囊括主要的密码算法、常用的密钥和证书封装管理功能及SSL协议。见[百度百科：OpenSSL](https://baike.baidu.com/item/OpenSSL)
 
 ## 2. Tunnelblick是什么？
 Tunnelblick是专为MAC设计，免费开源的VPN管理软件，用于管理用户账户，和服务器建立连接。它包容多种VPN，但不提供VPN服务。
