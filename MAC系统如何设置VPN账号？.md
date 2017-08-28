@@ -19,23 +19,23 @@ Tunnelblick是专为MAC设计，免费开源的VPN管理软件，用于管理用
 1. 登陆[Tunnelblick官网](https://tunnelblick.net/index.html)；
 2. 根据提示，下载:
 
-![下载](https://d.pr/i/jSCowM+)
+<img src="https://d.pr/i/jSCowM+" width="50%" height="50%" />
 
 3. 双击**Tunnelblick**安装：
 
-![双击Tunnelblick安装](https://d.pr/i/4sZFlC+)
+<img src="https://d.pr/i/4sZFlC+" width="50%" height="50%" />
 
 4. 选择**打开**
 
-![](https://d.pr/i/Xcz4qL+)
+<img src="https://d.pr/i/Xcz4qL+" width="50%" height="50%" />
 
 5. 输入**开机密码**
 
-![](https://d.pr/i/EHoe77+)
+<img src="https://d.pr/i/EHoe77+" width="50%" height="50%" />
 
 6. 选择**我有配置文件**。*注*：配置文件由你的IT人员提供，一般是client.ovpn。
 
-![](https://d.pr/i/PAV66F+)
+<img src="https://d.pr/i/PAV66F+" width="50%" height="50%" />
 
 7. 你的VPN供应商或IT人员会提供你4个文件：
 > client.ovpn
